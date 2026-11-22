@@ -15,9 +15,14 @@
   <a href="#contact">Contact</a>
 </p>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-mobile.webp">
+  <img src="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-wide.webp" width="100%" alt="dot. app family: inei., yomiba., sovo., narai., dict., aki., and Kotoba Atlas. The inei. editor shows a photo with its adjustment controls.">
+</picture>
+
 ## First look at inei.
 
-<p><a href="https://github.com/Somamill/inei-support"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/inei.svg" width="64" height="64" alt="inei. support and privacy"></a></p>
+<p><a href="https://github.com/Somamill/inei-support"><img src="assets/projects/app-inei.webp" width="64" height="64" alt="inei. support and privacy"></a></p>
 
 **inei.** is my new iPhone and iPad camera and photo editor. Shoot or open a photo from Apple Photos, adjust light and color, and compare the edit with the original.
 
@@ -27,11 +32,11 @@
 
 | App | What it’s for |
 | --- | --- |
-| <a href="https://apps.apple.com/us/app/id6834109889"><img src="assets/projects/read.png" width="24" height="24" alt="" /> <strong>yomiba.</strong></a> | Read books and saved articles. Keep the passages you highlight. |
-| <a href="https://apps.apple.com/us/app/id6834434329"><img src="assets/projects/sovo.png" width="24" height="24" alt="" /> <strong>sovo.</strong></a> | Listen to your own audiobooks. |
-| <a href="https://apps.apple.com/us/app/id6834110293"><img src="assets/projects/immersed.png" width="24" height="24" alt="" /> <strong>narai.</strong></a> | Learn Japanese from your videos and subtitles. |
-| <a href="support/dict/SUPPORT.md"><img src="assets/projects/dict.png" width="24" height="24" alt="" /> <strong>dict.</strong></a> | Look up Japanese offline with Kotoba Atlas. |
-| <a href="https://github.com/Somamill/aki-support"><img src="assets/projects/aki.png" width="24" height="24" alt="" /> <strong>aki.</strong></a> | Find what’s taking up space on your Mac. |
+| <a href="https://apps.apple.com/us/app/id6834109889"><img src="assets/projects/app-yomiba.webp" width="24" height="24" alt="" /> <strong>yomiba.</strong></a> | Read books and saved articles. Keep the passages you highlight. |
+| <a href="https://apps.apple.com/us/app/id6834434329"><img src="assets/projects/app-sovo.webp" width="24" height="24" alt="" /> <strong>sovo.</strong></a> | Listen to your own audiobooks. |
+| <a href="https://apps.apple.com/us/app/id6834110293"><img src="assets/projects/app-narai.webp" width="24" height="24" alt="" /> <strong>narai.</strong></a> | Learn Japanese from your videos and subtitles. |
+| <a href="support/dict/SUPPORT.md"><img src="assets/projects/app-dict.webp" width="24" height="24" alt="" /> <strong>dict.</strong></a> | Look up Japanese offline with Kotoba Atlas. |
+| <a href="https://github.com/Somamill/aki-support"><img src="assets/projects/app-aki.webp" width="24" height="24" alt="" /> <strong>aki.</strong></a> | Find what’s taking up space on your Mac. |
 
 [Full dot. catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) · [App support and privacy](support/)
 
