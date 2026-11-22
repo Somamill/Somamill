@@ -1,28 +1,50 @@
-# Max Miller
+<h1 align="center">Max Miller</h1>
 
-<a href="https://github.com/Somamill/"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/github.png" width="34" height="34" alt="GitHub"></a> <a href="https://www.reddit.com/user/dot-app/"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/reddit.png" width="34" height="34" alt="Reddit"></a> <a href="https://ko-fi.com/somamill"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/kofi.png" width="34" height="34" alt="Ko-fi"></a>
+<p align="center">I build apps for reading, listening, learning Japanese, and making photos.</p>
 
-[Apps](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) | [Reddit](https://www.reddit.com/user/dot-app/) | [Contact](#contact)
+<p align="center">
+  <a href="https://github.com/Somamill?tab=repositories"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/github.png" width="34" height="34" alt="GitHub repositories"></a>
+  <a href="https://www.reddit.com/user/dot-app/"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/reddit.png" width="34" height="34" alt="dot. on Reddit"></a>
+  <a href="https://ko-fi.com/somamill"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/kofi.png" width="34" height="34" alt="Support on Ko-fi"></a>
+</p>
 
-I build reading and listening tools, Japanese learning software, Mac utilities, and games.
+<p align="center">
+  <a href="#dot-apps">dot. apps</a> |
+  <a href="#open-source">Open source</a> |
+  <a href="https://www.reddit.com/user/dot-app/">Reddit</a> |
+  <a href="#contact">Contact</a>
+</p>
 
-## dot. product family
+## First look at inei.
 
-Apps for reading, listening, learning, and making room on your Mac. Explore the [dot. product catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) and the [versioned design system](https://github.com/Somamill/dot-brand-kit/releases).
+<p><a href="https://github.com/Somamill/inei-support"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/inei.svg" width="64" height="64" alt="inei. support and privacy"></a></p>
 
-| Project | What it does |
+**inei.** is my new iPhone and iPad camera and photo editor. Shoot or open a photo from Apple Photos, adjust light and color, and compare the edit with the original.
+
+[Support and privacy](https://github.com/Somamill/inei-support) · [Send feedback](mailto:max@miller-max.com?subject=inei.%20feedback)
+
+## dot. apps
+
+| App | What it’s for |
 | --- | --- |
-| <img src="assets/projects/read.png" width="24" height="24" alt="" /> [yomiba.](https://apps.apple.com/us/app/read-books-highlights/id6834109889) | Read EPUBs and saved articles, and keep highlights. |
-| <img src="assets/projects/sovo.png" width="24" height="24" alt="" /> [sovo.](https://apps.apple.com/us/app/sovo/id6834434329) | Listen to your own audiobooks on Apple devices. |
-| <img src="assets/projects/immersed.png" width="24" height="24" alt="" /> [narai.](https://apps.apple.com/us/app/id6834110293) | Study Japanese with subtitles and vocabulary. [Immersed. for Mac](https://github.com/Somamill/immersed-community) is the full-featured community edition. |
-| <img src="assets/projects/dict.png" width="24" height="24" alt="" /> [dict.](https://github.com/Somamill/Somamill/blob/main/support/dict/SUPPORT.md) | A native Japanese dictionary powered by Kotoba Atlas. |
-| <img src="assets/projects/aki.png" width="24" height="24" alt="" /> [aki.](https://github.com/Somamill/aki-support) | Find what’s taking up space on your Mac and review files before removing them. |
-| <img src="assets/projects/atlas.png" width="24" height="24" alt="" /> [Kotoba Atlas](https://github.com/Somamill/kotoba-atlas) | Versioned Japanese dictionary data. |
+| <a href="https://apps.apple.com/us/app/id6834109889"><img src="assets/projects/read.png" width="24" height="24" alt="" /> <strong>yomiba.</strong></a> | Read books and saved articles. Keep the passages you highlight. |
+| <a href="https://apps.apple.com/us/app/id6834434329"><img src="assets/projects/sovo.png" width="24" height="24" alt="" /> <strong>sovo.</strong></a> | Listen to your own audiobooks. |
+| <a href="https://apps.apple.com/us/app/id6834110293"><img src="assets/projects/immersed.png" width="24" height="24" alt="" /> <strong>narai.</strong></a> | Learn Japanese from your videos and subtitles. |
+| <a href="support/dict/SUPPORT.md"><img src="assets/projects/dict.png" width="24" height="24" alt="" /> <strong>dict.</strong></a> | Look up Japanese offline with Kotoba Atlas. |
+| <a href="https://github.com/Somamill/aki-support"><img src="assets/projects/aki.png" width="24" height="24" alt="" /> <strong>aki.</strong></a> | Find what’s taking up space on your Mac. |
+
+[Full dot. catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) · [App support and privacy](support/)
+
+## Open source
+
+- **[Immersed. for Mac](https://github.com/Somamill/immersed-community)** · The full-featured community edition for studying Japanese with video, audio, and subtitles.
+- **[Kotoba Atlas](https://github.com/Somamill/kotoba-atlas)** · Versioned Japanese dictionary data.
+- **[dot. design system](https://github.com/Somamill/dot-brand-kit)** · The shared foundations behind the apps.
 
 ## Independent projects
 
-- <img src="assets/projects/shinkoiwa.png" width="24" height="24" alt="" /> [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) is an original neon night-watch game by Nick, Baris and Max. Its public support page has help and privacy information.
-- <img src="assets/projects/listen-desktop.png" width="24" height="24" alt="" /> [listen-desktop](https://github.com/Somamill/listen-desktop) is a separate macOS audiobook discovery and catalogue project.
+- <a href="https://github.com/Somamill/shinkoiwa-support"><img src="assets/projects/shinkoiwa.png" width="24" height="24" alt="" /> <strong>Shinkoiwa Sardistic</strong></a> · A neon night-watch game by Nick, Baris, and Max.
+- <a href="https://github.com/Somamill/listen-desktop"><img src="assets/projects/listen-desktop.png" width="24" height="24" alt="" /> <strong>listen-desktop</strong></a> · A macOS audiobook discovery and catalogue project.
 
 ## 日本語 / Deutsch
 
@@ -32,4 +54,6 @@ Installationshinweise und verfügbare Sprachen findest du im jeweiligen Projekt.
 
 ## Contact
 
-Questions, ideas, or spotted a bug? [Email Max](mailto:max@miller-max.com). Feedback is always welcome.
+Got a question, an idea, or a bug to report? [Email me](mailto:max@miller-max.com). I’d love to hear from you.
+
+[Support on Ko-fi](https://ko-fi.com/somamill)
