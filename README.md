@@ -16,8 +16,8 @@
 </p>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-mobile.webp">
-  <img src="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-wide.webp" width="100%" alt="dot. app family: inei., yomiba., sovo., narai., dict., aki., and Kotoba Atlas. The inei. editor shows a photo with its adjustment controls.">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-mobile.webp?v=2">
+  <img src="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-wide.webp?v=2" width="100%" alt="dot. app family: inei., yomiba., sovo., narai., dict., aki., and Kotoba Atlas. The inei. editor shows a photo with its adjustment controls.">
 </picture>
 
 ## First look at inei.
@@ -43,7 +43,7 @@
 ## Open source
 
 - **[Immersed. for Mac](https://github.com/Somamill/immersed-community)** · The full-featured community edition for studying Japanese with video, audio, and subtitles.
-- **[Kotoba Atlas](https://github.com/Somamill/kotoba-atlas)** · Versioned Japanese dictionary data.
+- <a href="https://github.com/Somamill/kotoba-atlas"><img src="assets/projects/app-atlas.webp" width="24" height="24" alt=""> <strong>Kotoba Atlas</strong></a> · Versioned Japanese dictionary data.
 - **[dot. design system](https://github.com/Somamill/dot-brand-kit)** · The shared foundations behind the apps.
 
 ## Independent projects
