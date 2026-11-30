@@ -1,0 +1,32 @@
+# Max Miller | dot. アプリと公開プロジェクト
+
+[English](README.md) · **日本語** · [Deutsch](README.de.md)
+
+Max Miller です。読書、オーディオブック、日本語学習、写真編集、Mac のストレージ管理に役立つアプリを開発しています。
+
+## dot. アプリ
+
+| アプリ | できること・入手先 |
+| --- | --- |
+| **inei.** | iPhone・iPad のカメラと写真編集。元の写真と編集結果を比べられます。[App Store](https://apps.apple.com/jp/app/id6837803235) · [サポート](https://github.com/Somamill/inei-support) |
+| **yomiba.** | 本や保存した記事を読み、大切な箇所をマークできます。[App Store](https://apps.apple.com/jp/app/id6834109889) · [サポート](support/read/SUPPORT.md) |
+| **sovo.** | 手持ちのオーディオブックを読み込み、続きから再生できます。[App Store](https://apps.apple.com/jp/app/id6834434329) · [Android・BOOX](https://github.com/Somamill/sovo-android) · [Apple 版のサポート](https://github.com/Somamill/sovo-support) |
+| **narai.** | 動画や字幕を使った日本語学習。字幕の単語を調べられます。[App Store](https://apps.apple.com/jp/app/id6834110293) · [Mac コミュニティ版](https://github.com/Somamill/immersed-community) |
+| **dict.** | オフラインで使える日本語辞書。[サポートとプライバシー](https://github.com/Somamill/dict-support) |
+| **aki.** | Mac の容量を使っているファイルを確認できます。[サポートとプライバシー](https://github.com/Somamill/aki-support) |
+
+Apple のモバイル版では inei. と sovo. が日本語を含む12言語、yomiba. と narai. が英語と掲載されています。Android 版 sovo. にも日本語の表示があります。辞書の訳語の言語はアプリの表示言語とは別です。
+
+## 公開プロジェクト
+
+- [Kotoba Atlas](https://github.com/Somamill/kotoba-atlas) · 英語版とドイツ語版の日本語辞書データ
+- [dot. Brand Kit](https://github.com/Somamill/dot-brand-kit) · アプリ一覧と共通のデザイン基準
+- [dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite) · コーディングエージェントのためのビルドとテストのガイド
+
+## 独立プロジェクト
+
+- [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · 夜の街を見回るインディーゲーム
+- [POBUMO](https://github.com/Somamill/POBUMO) · Unity 製の 3D マッチ3パズルのプロトタイプ
+- [listen-desktop](https://github.com/Somamill/listen-desktop) · Mac 向けオーディオブック検索・管理
+
+ご質問やご意見は [メール](mailto:max@miller-max.com) または [Reddit](https://www.reddit.com/user/dot-app/) へ。[Ko-fi で応援する](https://ko-fi.com/somamill)
