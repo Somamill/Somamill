@@ -1,6 +1,6 @@
 <h1 align="center">Max Miller</h1>
 
-<p align="center">I build apps for reading, listening, learning Japanese, and making photos.</p>
+<p align="center">I’m Max. I build apps for reading, listening, learning Japanese, making photos, and managing Mac storage.</p>
 
 <p align="center">
   <a href="https://github.com/Somamill?tab=repositories"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/github.png" width="34" height="34" alt="GitHub repositories"></a>
@@ -11,54 +11,52 @@
 <p align="center">
   <a href="#dot-apps">dot. apps</a> |
   <a href="#open-source">Open source</a> |
-  <a href="https://www.reddit.com/user/dot-app/">Reddit</a> |
+  <a href="#independent-projects">Independent projects</a> |
   <a href="#contact">Contact</a>
 </p>
+
+<p align="center"><strong>English</strong> · <a href="README.ja.md" lang="ja">日本語</a> · <a href="README.de.md" lang="de">Deutsch</a></p>
 
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-mobile.webp?v=2">
   <img src="https://raw.githubusercontent.com/Somamill/Somamill/main/assets/dot-banner-wide.webp?v=2" width="100%" alt="dot. app family: inei., yomiba., sovo., narai., dict., aki., and Kotoba Atlas. The inei. editor shows a photo with its adjustment controls.">
 </picture>
 
-## First look at inei.
-
-<p><a href="https://github.com/Somamill/inei-support"><img src="assets/projects/app-inei.webp" width="64" height="64" alt="inei. support and privacy"></a></p>
-
-**inei.** is my new iPhone and iPad camera and photo editor. Shoot or open a photo from Apple Photos, adjust light and color, and compare the edit with the original.
-
-[Support and privacy](https://github.com/Somamill/inei-support) · [Send feedback](mailto:max@miller-max.com?subject=inei.%20feedback)
-
 ## dot. apps
 
-| App | What it’s for |
-| --- | --- |
-| <a href="https://apps.apple.com/us/app/id6834109889"><img src="assets/projects/app-yomiba.webp" width="24" height="24" alt="" /> <strong>yomiba.</strong></a> | Read books and saved articles. Keep the passages you highlight. |
-| <a href="https://apps.apple.com/us/app/id6834434329"><img src="assets/projects/app-sovo.webp" width="24" height="24" alt="" /> <strong>sovo.</strong></a> | Listen to your own audiobooks. |
-| <a href="https://apps.apple.com/us/app/id6834110293"><img src="assets/projects/app-narai.webp" width="24" height="24" alt="" /> <strong>narai.</strong></a> | Learn Japanese from your videos and subtitles. |
-| <a href="support/dict/SUPPORT.md"><img src="assets/projects/app-dict.webp" width="24" height="24" alt="" /> <strong>dict.</strong></a> | Look up Japanese offline with Kotoba Atlas. |
-| <a href="https://github.com/Somamill/aki-support"><img src="assets/projects/app-aki.webp" width="24" height="24" alt="" /> <strong>aki.</strong></a> | Find what’s taking up space on your Mac. |
+- <img src="assets/projects/app-inei.webp" width="24" height="24" alt=""> **inei.** Camera and photo editor for iPhone and iPad.
+  [App Store](https://apps.apple.com/app/id6837803235) · [Help and privacy](https://github.com/Somamill/inei-support)
+- <img src="assets/projects/app-yomiba.webp" width="24" height="24" alt=""> **yomiba.** Read books and saved articles. Keep your highlights.
+  [App Store](https://apps.apple.com/app/id6834109889) · [Help and privacy](support/read/SUPPORT.md)
+- <img src="assets/projects/app-sovo.webp" width="24" height="24" alt=""> **sovo.** Listen to your own audiobooks and resume where you left off.
+  [Apple App Store](https://apps.apple.com/app/id6834434329) · [Android and BOOX](https://github.com/Somamill/sovo-android) · [Apple help](https://github.com/Somamill/sovo-support)
+- <img src="assets/projects/app-narai.webp" width="24" height="24" alt=""> **narai.** Study Japanese with video, subtitles and word lookup.
+  [App Store](https://apps.apple.com/app/id6834110293) · [Mac community edition and help](https://github.com/Somamill/immersed-community)
+- <img src="assets/projects/app-dict.webp" width="24" height="24" alt=""> **dict.** Look up Japanese words offline with Kotoba Atlas.
+  [Help and privacy](https://github.com/Somamill/dict-support)
+- <img src="assets/projects/app-aki.webp" width="24" height="24" alt=""> **aki.** See what’s using storage on your Mac.
+  [Help and privacy](https://github.com/Somamill/aki-support)
 
-[Full dot. catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) · [App support and privacy](support/)
+[Full dot. catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) · [Support and privacy directory](support/)
+
+### App languages
+
+Apple’s mobile listings report 12 interface languages for inei. and sovo. and English for yomiba. and narai. The sovo. Android edition documents 12 language selections separately. Kotoba Atlas’s definition languages are separate from each app’s interface. See the product listing or project documentation for the current edition.
 
 ## Open source
 
-- **[Immersed. for Mac](https://github.com/Somamill/immersed-community)** · The full-featured community edition for studying Japanese with video, audio, and subtitles.
-- <a href="https://github.com/Somamill/kotoba-atlas"><img src="assets/projects/app-atlas.webp" width="24" height="24" alt=""> <strong>Kotoba Atlas</strong></a> · Versioned Japanese dictionary data.
-- **[dot. design system](https://github.com/Somamill/dot-brand-kit)** · The shared foundations behind the apps.
+- **[Immersed. for Mac](https://github.com/Somamill/immersed-community)** · Community edition for studying Japanese with video, audio, and subtitles.
+- **[sovo. for Android](https://github.com/Somamill/sovo-android)** · Local audiobook player for Android and BOOX.
+- **[Kotoba Atlas](https://github.com/Somamill/kotoba-atlas)** · Versioned Japanese dictionary data with English and German editions.
+- **[dot. Brand Kit](https://github.com/Somamill/dot-brand-kit)** · Design tokens, accessibility, localization, and the product catalogue.
+- **[dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite)** · Local build, test, and multi-repository guides for coding agents.
 
 ## Independent projects
 
-- <a href="https://github.com/Somamill/shinkoiwa-support"><img src="assets/projects/shinkoiwa.png" width="24" height="24" alt="" /> <strong>Shinkoiwa Sardistic</strong></a> · A neon night-watch game by Nick, Baris, and Max.
-- <a href="https://github.com/Somamill/listen-desktop"><img src="assets/projects/listen-desktop.png" width="24" height="24" alt="" /> <strong>listen-desktop</strong></a> · A macOS audiobook discovery and catalogue project.
-
-## 日本語 / Deutsch
-
-日本語の辞書データと導入方法は [Kotoba Atlas](https://github.com/Somamill/kotoba-atlas) をご覧ください。ゲームのサポートは [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) にあります。
-
-Installationshinweise und verfügbare Sprachen findest du im jeweiligen Projekt. Die [dot. Übersicht](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) führt zu den einzelnen Produkten.
+- **[Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support)** · A neon night-watch game by Nick, Baris, and Max. [App Store](https://apps.apple.com/app/id6835122148)
+- **[POBUMO](https://github.com/Somamill/POBUMO)** · A Unity 3D match-three game prototype for iOS and Android.
+- **[listen-desktop](https://github.com/Somamill/listen-desktop)** · Independent Mac audiobook discovery and catalogue.
 
 ## Contact
 
-Got a question, an idea, or a bug to report? [Email me](mailto:max@miller-max.com). I’d love to hear from you.
-
-[Support on Ko-fi](https://ko-fi.com/somamill)
+Have a question, an idea, or a bug to share? [Email me](mailto:max@miller-max.com), say hello [on Reddit](https://www.reddit.com/user/dot-app/), or [support my work on Ko-fi](https://ko-fi.com/somamill).
