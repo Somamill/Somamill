@@ -1,5 +1,7 @@
 # dot. app support
 
+- [inei. support and privacy](https://github.com/Somamill/inei-support)
+- [sovo. for Android and BOOX](https://github.com/Somamill/sovo-android)
 - [yomiba. support](read/SUPPORT.md) · [Privacy](read/PRIVACY.md)
 - [sovo. support](sovo/SUPPORT.md) · [Privacy](sovo/PRIVACY.md)
 - [dict. support](dict/SUPPORT.md) · [Privacy](dict/PRIVACY.md)
