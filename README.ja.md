@@ -25,8 +25,8 @@ Apple のモバイル版では inei. と sovo. が日本語を含む12言語、y
 
 ## 独立プロジェクト
 
-- [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · 夜の街を見回るインディーゲーム
-- [POBUMO](https://github.com/Somamill/POBUMO) · Unity 製の 3D マッチ3パズルのプロトタイプ
-- [listen-desktop](https://github.com/Somamill/listen-desktop) · Mac 向けオーディオブック検索・管理
+- <img src="assets/projects/independent/shinkoiwa.webp" width="24" height="24" alt=""> [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · 夜の街を見回るインディーゲーム
+- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> [POBUMO](https://github.com/Somamill/POBUMO) · Unity 製の 3D マッチ3パズルのプロトタイプ
+- <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> [listen-desktop](https://github.com/Somamill/listen-desktop) · Mac 向けオーディオブック検索・管理
 
 ご質問やご意見は [メール](mailto:max@miller-max.com) または [Reddit](https://www.reddit.com/user/dot-app/) へ。[Ko-fi で応援する](https://ko-fi.com/somamill)
