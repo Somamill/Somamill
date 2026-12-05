@@ -20,13 +20,13 @@ Apple のモバイル版では inei. と sovo. が日本語を含む12言語、y
 ## 公開プロジェクト
 
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/kotoba-atlas.webp" width="24" height="24" alt=""> [Kotoba Atlas](https://github.com/Somamill/kotoba-atlas) · 英語版とドイツ語版の日本語辞書データ
-- [dot. Brand Kit](https://github.com/Somamill/dot-brand-kit) · アプリ一覧と共通のデザイン基準
-- [dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite) · コーディングエージェントのためのビルドとテストのガイド
+- <img src="assets/projects/suites/dot-brand-kit.webp" width="24" height="24" alt=""> [dot. Brand Kit](https://github.com/Somamill/dot-brand-kit) · アプリ一覧と共通のデザイン基準
+- <img src="assets/projects/suites/dot-agent-toolsuite.webp" width="24" height="24" alt=""> [dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite) · コーディングエージェントのためのビルドとテストのガイド
 
 ## 独立プロジェクト
 
 - <img src="assets/projects/independent/shinkoiwa.webp" width="24" height="24" alt=""> [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · 夜の街を見回るインディーゲーム
-- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> [POBUMO](https://github.com/Somamill/POBUMO) · Unity 製の 3D マッチ3パズルのプロトタイプ
+- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> [POBUMO](https://github.com/Somamill/POBUMO) · Unity 製の 3D マッチ3パズルのプロトタイプ · [App Store](https://apps.apple.com/jp/app/pobumo/id6841948756)
 - <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> [listen-desktop](https://github.com/Somamill/listen-desktop) · Mac 向けオーディオブック検索・管理
 
 ご質問やご意見は [メール](mailto:max@miller-max.com) または [Reddit](https://www.reddit.com/user/dot-app/) へ。[Ko-fi で応援する](https://ko-fi.com/somamill)
