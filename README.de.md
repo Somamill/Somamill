@@ -20,13 +20,13 @@ In Apples mobilen Store-Einträgen sind inei. und sovo. mit zwölf Sprachen eins
 ## Öffentliche Projekte
 
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/kotoba-atlas.webp" width="24" height="24" alt=""> [Kotoba Atlas](https://github.com/Somamill/kotoba-atlas) · Japanische Wörterbuchdaten mit englischen und deutschen Ausgaben
-- [dot. Brand Kit](https://github.com/Somamill/dot-brand-kit) · App-Katalog und gemeinsame Designstandards
-- [dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite) · Build- und Testleitfäden für Coding-Agenten
+- <img src="assets/projects/suites/dot-brand-kit.webp" width="24" height="24" alt=""> [dot. Brand Kit](https://github.com/Somamill/dot-brand-kit) · App-Katalog und gemeinsame Designstandards
+- <img src="assets/projects/suites/dot-agent-toolsuite.webp" width="24" height="24" alt=""> [dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite) · Build- und Testleitfäden für Coding-Agenten
 
 ## Unabhängige Projekte
 
 - <img src="assets/projects/independent/shinkoiwa.webp" width="24" height="24" alt=""> [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · Indie-Spiel auf nächtlicher Patrouille
-- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> [POBUMO](https://github.com/Somamill/POBUMO) · 3D-Match-3-Prototyp in Unity
+- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> [POBUMO](https://github.com/Somamill/POBUMO) · 3D-Match-3-Prototyp in Unity · [US App Store](https://apps.apple.com/us/app/pobumo/id6841948756)
 - <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> [listen-desktop](https://github.com/Somamill/listen-desktop) · Hörbücher am Mac entdecken und organisieren
 
 Fragen oder Ideen? Schreib mir per [E-Mail](mailto:max@miller-max.com) oder auf [Reddit](https://www.reddit.com/user/dot-app/). [Auf Ko-fi unterstützen](https://ko-fi.com/somamill)
