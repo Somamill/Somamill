@@ -25,8 +25,8 @@ In Apples mobilen Store-Einträgen sind inei. und sovo. mit zwölf Sprachen eins
 
 ## Unabhängige Projekte
 
-- [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · Indie-Spiel auf nächtlicher Patrouille
-- [POBUMO](https://github.com/Somamill/POBUMO) · 3D-Match-3-Prototyp in Unity
-- [listen-desktop](https://github.com/Somamill/listen-desktop) · Hörbücher am Mac entdecken und organisieren
+- <img src="assets/projects/independent/shinkoiwa.webp" width="24" height="24" alt=""> [Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support) · Indie-Spiel auf nächtlicher Patrouille
+- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> [POBUMO](https://github.com/Somamill/POBUMO) · 3D-Match-3-Prototyp in Unity
+- <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> [listen-desktop](https://github.com/Somamill/listen-desktop) · Hörbücher am Mac entdecken und organisieren
 
 Fragen oder Ideen? Schreib mir per [E-Mail](mailto:max@miller-max.com) oder auf [Reddit](https://www.reddit.com/user/dot-app/). [Auf Ko-fi unterstützen](https://ko-fi.com/somamill)

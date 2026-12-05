@@ -45,17 +45,17 @@ Apple’s mobile listings report 12 interface languages for inei. and sovo. and 
 
 ## Open source
 
-- **[Immersed. for Mac](https://github.com/Somamill/immersed-community)** · Community edition for studying Japanese with video, audio, and subtitles.
-- **[sovo. for Android](https://github.com/Somamill/sovo-android)** · Local audiobook player for Android and BOOX.
+- <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/narai.webp" width="24" height="24" alt=""> **[Immersed. for Mac](https://github.com/Somamill/immersed-community)** · Community edition for studying Japanese with video, audio, and subtitles.
+- <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/sovo.webp" width="24" height="24" alt=""> **[sovo. for Android](https://github.com/Somamill/sovo-android)** · Local audiobook player for Android and BOOX.
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/kotoba-atlas.webp" width="24" height="24" alt=""> **[Kotoba Atlas](https://github.com/Somamill/kotoba-atlas)** · Versioned Japanese dictionary data with English and German editions.
 - **[dot. Brand Kit](https://github.com/Somamill/dot-brand-kit)** · Design tokens, accessibility, localization, and the product catalogue.
 - **[dot. Agent Toolsuite](https://github.com/Somamill/dot-agent-toolsuite)** · Local build, test, and multi-repository guides for coding agents.
 
 ## Independent projects
 
-- **[Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support)** · A neon night-watch game by Nick, Baris, and Max. [App Store](https://apps.apple.com/app/id6835122148)
-- **[POBUMO](https://github.com/Somamill/POBUMO)** · A Unity 3D match-three game prototype for iOS and Android.
-- **[listen-desktop](https://github.com/Somamill/listen-desktop)** · Independent Mac audiobook discovery and catalogue.
+- <img src="assets/projects/independent/shinkoiwa.webp" width="24" height="24" alt=""> **[Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support)** · A neon night-watch game by Nick, Baris, and Max. [App Store](https://apps.apple.com/app/id6835122148)
+- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> **[POBUMO](https://github.com/Somamill/POBUMO)** · A Unity 3D match-three game prototype for iOS and Android.
+- <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> **[listen-desktop](https://github.com/Somamill/listen-desktop)** · Independent Mac audiobook discovery and catalogue.
 
 ## Contact
 
