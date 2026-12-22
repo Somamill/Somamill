@@ -1,6 +1,6 @@
 <h1 align="center">Max Miller</h1>
 
-<p align="center">I’m Max. I build apps for reading, listening, learning Japanese, making photos, and managing Mac storage.</p>
+<p align="center">Independent developer of dot. apps for reading, listening, learning Japanese, and making photos. I also build tools for the Mac and work on games.</p>
 
 <p align="center">
   <a href="https://github.com/Somamill?tab=repositories"><img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/foundation/social/github.png" width="34" height="34" alt="GitHub repositories"></a>
@@ -33,7 +33,7 @@
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/narai.webp" width="24" height="24" alt=""> **narai.** Study Japanese with video, subtitles and word lookup.
   [App Store](https://apps.apple.com/app/id6834110293) · [Mac community edition and help](https://github.com/Somamill/immersed-community)
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/dict.webp" width="24" height="24" alt=""> **dict.** Look up Japanese words offline with Kotoba Atlas.
-  [Help and privacy](https://github.com/Somamill/dict-support)
+  [App Store](https://apps.apple.com/app/id6836307774) · [Help and privacy](https://github.com/Somamill/dict-support)
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/aki.webp" width="24" height="24" alt=""> **aki.** See what’s using storage on your Mac.
   [Help and privacy](https://github.com/Somamill/aki-support)
 
@@ -54,7 +54,7 @@ Apple’s mobile listings report 12 interface languages for inei. and sovo. and 
 ## Independent projects
 
 - <img src="assets/projects/independent/shinkoiwa.webp" width="24" height="24" alt=""> **[Shinkoiwa Sardistic](https://github.com/Somamill/shinkoiwa-support)** · A neon night-watch game by Nick, Baris, and Max. [App Store](https://apps.apple.com/app/id6835122148)
-- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> **[POBUMO](https://github.com/Somamill/POBUMO)** · A Unity 3D match-three game prototype for iOS and Android. · [App Store](https://apps.apple.com/us/app/pobumo/id6841948756)
+- <img src="assets/projects/independent/pobumo.webp" width="24" height="24" alt=""> **[POBUMO](https://github.com/Somamill/POBUMO)** · A portrait match-three game made in Unity. · [App Store](https://apps.apple.com/us/app/pobumo/id6841948756)
 - <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> **[listen-desktop](https://github.com/Somamill/listen-desktop)** · Independent Mac audiobook discovery and catalogue.
 
 ## Contact
