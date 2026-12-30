@@ -41,7 +41,7 @@
 
 ### App languages
 
-Apple’s mobile listings report 12 interface languages for inei. and sovo. and English for yomiba. and narai. The sovo. Android edition documents 12 language selections separately. Kotoba Atlas’s definition languages are separate from each app’s interface. See the product listing or project documentation for the current edition.
+Apple lists 12 interface languages for inei., sovo. and narai. on iPhone and iPad. dict. also offers both Simplified and Traditional Chinese. yomiba. currently lists English. Kotoba Atlas definition languages are listed separately.
 
 ## Open source
 
