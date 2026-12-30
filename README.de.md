@@ -12,10 +12,10 @@ Ich bin Max Miller. Ich entwickle Apps zum Lesen, Hörbuchhören, Japanischlerne
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/yomiba.webp" width="24" height="24" alt=""> **yomiba.** | Bücher und gespeicherte Artikel lesen und Textstellen markieren. [App Store](https://apps.apple.com/de/app/id6834109889) · [Hilfe](support/read/SUPPORT.md) |
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/sovo.webp" width="24" height="24" alt=""> **sovo.** | Eigene Hörbücher importieren und an der letzten Stelle weiterhören. [App Store](https://apps.apple.com/de/app/id6834434329) · [Android und BOOX](https://github.com/Somamill/sovo-android) · [Hilfe für Apple-Geräte](https://github.com/Somamill/sovo-support) |
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/narai.webp" width="24" height="24" alt=""> **narai.** | Japanisch mit Videos und Untertiteln lernen und Wörter direkt nachschlagen. [App Store](https://apps.apple.com/de/app/id6834110293) · [Community-Version für Mac](https://github.com/Somamill/immersed-community) |
-| <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/dict.webp" width="24" height="24" alt=""> **dict.** | Japanische Wörter offline nachschlagen. [Hilfe und Datenschutz](https://github.com/Somamill/dict-support) |
+| <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/dict.webp" width="24" height="24" alt=""> **dict.** | Japanische Wörter offline nachschlagen. [App Store](https://apps.apple.com/app/id6836307774) · [Hilfe und Datenschutz](https://github.com/Somamill/dict-support) |
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/aki.webp" width="24" height="24" alt=""> **aki.** | Herausfinden, welche Dateien Speicher auf dem Mac belegen. [Hilfe und Datenschutz](https://github.com/Somamill/aki-support) |
 
-In Apples mobilen Store-Einträgen sind inei. und sovo. mit zwölf Sprachen einschließlich Deutsch gelistet. yomiba. und narai. sind mit Englisch gelistet. Die Android-Ausgabe von sovo. bietet ebenfalls Deutsch. Die Sprachen der Wörterbuchdefinitionen werden separat geführt.
+Apple führt inei., sovo. und narai. auf iPhone und iPad mit zwölf Oberflächensprachen einschließlich Deutsch. dict. bietet außerdem vereinfachtes und traditionelles Chinesisch. Für yomiba. ist derzeit Englisch gelistet. Die Definitionssprachen von Kotoba Atlas sind separat dokumentiert.
 
 ## Öffentliche Projekte
 
