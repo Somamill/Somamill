@@ -14,7 +14,7 @@ Max Miller です。読書、オーディオブック、日本語学習、写真
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/narai.webp" width="24" height="24" alt=""> **narai.** | 動画や字幕を使った日本語学習。字幕の単語を調べられます。[App Store](https://apps.apple.com/jp/app/id6834110293) · [Mac コミュニティ版](https://github.com/Somamill/immersed-community) |
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/dict.webp" width="24" height="24" alt=""> **dict.** | オフラインで使える日本語辞書。[App Store](https://apps.apple.com/app/id6836307774) · [サポートとプライバシー](https://github.com/Somamill/dict-support) |
 | <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/aki.webp" width="24" height="24" alt=""> **aki.** | Mac の容量を使っているファイルを確認できます。[サポートとプライバシー](https://github.com/Somamill/aki-support) |
-| <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/yume.svg" width="24" height="24" alt=""> **yume.** | iPhoneとiPadで写真を短い映像に。開発中。 [プロジェクト紹介](http://apps.miller-max.com/#yume) |
+| <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/yume.svg" width="24" height="24" alt=""> **yume.** | iPhoneとiPadで写真を短い映像に。開発中。 [プロジェクト紹介](https://apps.miller-max.com/#yume) |
 
 AppleのiPhone・iPad版ストア情報では、inei.、sovo.、narai.は日本語を含む12言語に対応しています。dict.は中国語の簡体字・繁体字にも対応し、yomiba.の表示言語は現在英語です。Kotoba Atlasの辞書データの言語は別に案内しています。
 
