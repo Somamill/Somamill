@@ -36,6 +36,8 @@
   [App Store](https://apps.apple.com/app/id6836307774) · [Help and privacy](https://github.com/Somamill/dict-support)
 - <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/aki.webp" width="24" height="24" alt=""> **aki.** See what’s using storage on your Mac.
   [Help and privacy](https://github.com/Somamill/aki-support)
+- <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/yume.svg" width="24" height="24" alt=""> **yume.** Turn photos into short films on iPhone and iPad. In development.
+  [Project preview](https://apps.miller-max.com/#yume)
 
 [Full dot. catalogue](https://github.com/Somamill/dot-brand-kit/blob/main/CATALOGUE.md) · [Support and privacy directory](support/)
 
