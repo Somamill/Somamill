@@ -31,3 +31,5 @@ AppleのiPhone・iPad版ストア情報では、inei.、sovo.、narai.は日本�
 - <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> [listen-desktop](https://github.com/Somamill/listen-desktop) · Mac 向けオーディオブック検索・管理
 
 ご質問やご意見は [メール](mailto:max@miller-max.com) または [Reddit](https://www.reddit.com/user/dot-app/) へ。[Ko-fi で応援する](https://ko-fi.com/somamill)
+
+© 2027 Max Miller
