@@ -1,6 +1,6 @@
 # yomiba. support
 
-Email [max@miller-max.com](mailto:max@miller-max.com) or open a [GitHub issue](mailto:max@miller-max.com). Include your app version, platform, what you tried and any visible error. Do not post passwords, API tokens, private library addresses or copyrighted book files.
+Email [max@miller-max.com](mailto:max@miller-max.com). Include your app version, platform, what you tried and any visible error. Do not post passwords, API tokens, private library addresses or copyrighted book files.
 
 The Store edition reads imported files locally; optional library, Readwise and Hardcover connections need their own reachable services and credentials. No connection is required to import a local EPUB. The full community Mac edition includes additional external integrations.
 
