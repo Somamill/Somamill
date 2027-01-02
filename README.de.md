@@ -31,3 +31,5 @@ Apple führt inei., sovo. und narai. auf iPhone und iPad mit zwölf Oberflächen
 - <img src="assets/projects/independent/listen-desktop.webp" width="24" height="24" alt=""> [listen-desktop](https://github.com/Somamill/listen-desktop) · Hörbücher am Mac entdecken und organisieren
 
 Fragen oder Ideen? Schreib mir per [E-Mail](mailto:max@miller-max.com) oder auf [Reddit](https://www.reddit.com/user/dot-app/). [Auf Ko-fi unterstützen](https://ko-fi.com/somamill)
+
+© 2027 Max Miller
