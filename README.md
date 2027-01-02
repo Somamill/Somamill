@@ -62,3 +62,5 @@ Apple lists 12 interface languages for inei., sovo. and narai. on iPhone and iPa
 ## Contact
 
 Have a question, an idea, or a bug to share? [Email me](mailto:max@miller-max.com), say hello [on Reddit](https://www.reddit.com/user/dot-app/), or [support my work on Ko-fi](https://ko-fi.com/somamill).
+
+© 2027 Max Miller
