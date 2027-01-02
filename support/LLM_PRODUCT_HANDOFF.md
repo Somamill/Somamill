@@ -1,0 +1,11 @@
+# LLM handoff: public profile and support directory
+
+This is a public-facing documentation repository. Work only on catalogue/support accuracy and usability, never application implementation. Start with [PRODUCT_ENGINE_ROADMAP.md](PRODUCT_ENGINE_ROADMAP.md), existing README language variants, support/README.md, individual support/privacy pages and public Brand Kit catalogue. Inspect latest main and existing proposed fixes before editing.
+
+- Verify each product's public name, profile, public icon, support and privacy destination; inspect actual Store availability in the relevant public listing rather than internal state. Record a public URL and date for facts that can change. Never link a private repository, internal branch, private issue or unpublished release candidate.
+- Pick a bounded gap. Preserve existing profile design and public identity; keep descriptions short, direct and accessible. If a link opens mail, label it email; use issue label only if it actually opens a public tracker. Maintain German/Japanese equivalents when changing shared profile facts. Don't speculate about privacy, data collection or release status; if unverifiable, mark preview or omit claim.
+- For support, collect minimal anonymized reproduction information (app/OS version, steps, observed error). Do not ask for private documents, passwords, API keys, private media or bank/account data. Refer to applicable existing public privacy notice. Do not create a ticket, contact a customer or change visibility in this documentation task.
+- Check all edited Markdown links/anchors, alt texts and equivalent locale product lists. Inspect GitHub-style rendered layout/mobile where available, and check relative links against actual paths. List exactly what was tested and any unreachable external link; do not silently substitute guesses. No CI/poller or publication settings changes.
+- Make focused docs-only PR against current main; record exact commit, evidence, affected language pages and remaining checks. Keep draft for review when evidence is incomplete. Never expose private development or personal information in this public repository.
+
+This handoff is a maintenance checklist, not permission to change apps, ads, accounts, Store releases, or unrelated independent projects.
